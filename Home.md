@@ -25,7 +25,7 @@ $ pip --version
 # pip 18.1 from /usr/local/lib/python2.7/dist-packages/pip (python 2.7)
 ```
 
-Install Jupyter<br />
+Install [Jupyter](http://jupyter.org/)<br />
 `$ sudo pip install jupyter`
 
 Clone this repository and place in the notebook dir.<br />
