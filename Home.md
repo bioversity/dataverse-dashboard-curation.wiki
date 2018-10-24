@@ -13,7 +13,7 @@ $ python --version
 # Python 2.7.15
 ```
 
-**Install IPython**<br />
+**Install [IPython](https://ipython.org)**<br />
 `$ sudo apt-get -y install ipython ipython-notebook`
 
 **Upgrade pip**
