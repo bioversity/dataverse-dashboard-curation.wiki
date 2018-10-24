@@ -28,7 +28,17 @@ $ pip --version
 Install [Jupyter](http://jupyter.org/)<br />
 `$ sudo pip install jupyter`
 
-Clone this repository and place in the notebook dir.<br />
+Install [FuzzySet](https://pypi.org/project/fuzzyset/)<br />
+`$ sudo pip install fuzzyset`
+
+---
+
+Clone this repository and go to the notebook dir.<br />
+``` shell
+$ git clone git@github.com:bioversity/dataverse-dashboard-curation.git
+$ cd notebook
+```
+
 Now you can launch Jupyter Notebook:<br />
 ```$ jupyter notebook```
 
