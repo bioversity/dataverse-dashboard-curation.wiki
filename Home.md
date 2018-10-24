@@ -16,7 +16,7 @@ $ python --version
 **Install [IPython](https://ipython.org)**<br />
 `$ sudo apt-get -y install ipython ipython-notebook`
 
-**Upgrade [pip](https://pypi.org/project/pip/)**
+**Upgrade [PIP](https://pypi.org/project/pip/)**
 `$ sudo pip install --upgrade pip`
 
 And check PIP version
