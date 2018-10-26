@@ -6,6 +6,7 @@ Update the system<br />
 
 **Install Python**<br />
 `$ sudo apt-get -y install python2.7 python-pip python-dev`<br />
+`$ sudo apt-get install python3-pip`
 
 Check Python version<br />
 ``` bash
@@ -17,9 +18,11 @@ $ python3 --version
 
 **Install [IPython](https://ipython.org)**<br />
 `$ sudo apt-get -y install ipython ipython-notebook`
+`$ sudo apt-get -y install ipython3`
 
 **Upgrade [PIP](https://pypi.org/project/pip/)**
-`$ sudo pip install --upgrade pip`
+`$ pip install --upgrade pip`
+`$ pip3 install --upgrade pip --user`
 
 And check PIP version
 ``` bash
