@@ -11,6 +11,8 @@ Check Python version<br />
 ``` bash
 $ python --version
 # Python 2.7.15
+$ python3 --version
+# Python 3.6.6
 ```
 
 **Install [IPython](https://ipython.org)**<br />
