@@ -1,45 +1,35 @@
 # Installation
-The following guide is for a Linux/Debian environment and will install both version of python (2 and 3).
+The following guide is for a Linux/Debian environment and will install python 3 version.
 
 Update the system<br />
 `$ sudo apt-get update`
 
 **Install Python**<br />
 ``` bash
-$ sudo apt-get -y install python2.7 python3 python-dev python3-dev python-pip python3-pip
+$ sudo apt-get -y install python3 python3-dev python3-pip
 ```
 
 Check Python version<br />
 ``` bash
-$ python --version
-# Python 2.7.15
 $ python3 --version
 # Python 3.6.6
 ```
 
 **Install [IPython](https://ipython.org)**<br />
 ``` bash
-$ sudo apt-get -y install ipython ipython3 ipython-notebook
+$ sudo apt-get -y install ipython3 ipython-notebook
 ```
-
-**Upgrade [PIP](https://pypi.org/project/pip/)**
-``` bash
-$ pip install --upgrade pip
-$ pip3 install --upgrade pip --user
-```
-
 And check PIP version
 ``` bash
-$ pip --version
-# pip 18.1 from /usr/local/lib/python2.7/dist-packages/pip (python 2.7)
+$ pip3 --version
+# pip 9.0.1 from /usr/lib/python3/dist-packages (python 3.6)
 ```
 
 Install [Jupyter](http://jupyter.org/)<br />
-`$ sudo pip install jupyter`
+`$ sudo pip3 install jupyter`
 
 Install [FuzzySet](https://pypi.org/project/fuzzyset/)<br />
-`$ sudo pip install fuzzyset`
-
+`$ sudo pip3 install fuzzyset`
 ---
 
 Clone this repository and go to the notebook dir.<br />
