@@ -1,12 +1,13 @@
 # Installation
-The following guide is for a Linux/Debian environment.
+The following guide is for a Linux/Debian environment and will install both version of python (2 and 3).
 
 Update the system<br />
 `$ sudo apt-get update`
 
 **Install Python**<br />
-`$ sudo apt-get -y install python2.7 python-pip python-dev`<br />
-`$ sudo apt-get install python3-pip`
+``` bash
+$ sudo apt-get -y install python2.7 python3 python-dev python3-dev python-pip python3-pip
+```
 
 Check Python version<br />
 ``` bash
@@ -17,12 +18,15 @@ $ python3 --version
 ```
 
 **Install [IPython](https://ipython.org)**<br />
-`$ sudo apt-get -y install ipython ipython-notebook`
-`$ sudo apt-get -y install ipython3`
+``` bash
+$ sudo apt-get -y install ipython ipython3 ipython-notebook
+```
 
 **Upgrade [PIP](https://pypi.org/project/pip/)**
-`$ pip install --upgrade pip`
-`$ pip3 install --upgrade pip --user`
+``` bash
+$ pip install --upgrade pip
+$ pip3 install --upgrade pip --user
+```
 
 And check PIP version
 ``` bash
